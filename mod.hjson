@@ -1,0 +1,10 @@
+name: infinite-snow
+displayName: "Infinite Snow"
+subtitle: "Snow..."
+author: "Xenonix"
+description: The weather will be only snowy!
+version: "1.0"
+minGameVersion: "146"
+java: false
+hidden: true
+repo: Xenonixq/Infinite-Snow
